@@ -1,0 +1,24 @@
+<source>
+<job>
+<title><![CDATA[ Prodtest Desc A ]]></title>
+<description><![CDATA[ Prodtest description base ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://google.com ]]></url>
+<cpc><![CDATA[ 0.3 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt2-a ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Prodtest Desc B ]]></title>
+<description><![CDATA[ Prodtest description other ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://google.com ]]></url>
+<cpc><![CDATA[ 0.2 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt2-b ]]></referencenumber>
+</job>
+</source>

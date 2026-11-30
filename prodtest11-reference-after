@@ -1,0 +1,46 @@
+<source>
+<job>
+<title><![CDATA[ Prodtest Ref Job ]]></title>
+<description><![CDATA[ prodtest reference ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://google.com ]]></url>
+<cpc><![CDATA[ 0.3 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt11-rithwik ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Prodtest Ref B ]]></title>
+<description><![CDATA[ prodtest reference ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://google.com ]]></url>
+<cpc><![CDATA[ 0.2 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt11-b ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Prodtest Ref C ]]></title>
+<description><![CDATA[ prodtest reference ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://google.com ]]></url>
+<cpc><![CDATA[ 0.2 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt11-c ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Prodtest Ref D ]]></title>
+<description><![CDATA[ prodtest reference ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://google.com ]]></url>
+<cpc><![CDATA[ 0.2 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt11-d ]]></referencenumber>
+</job>
+</source>
