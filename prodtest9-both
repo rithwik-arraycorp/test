@@ -33,14 +33,14 @@
 <referencenumber><![CDATA[ pt9-c ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ Prodtest Warehouse ]]></title>
-<description><![CDATA[ prodtest both ]]></description>
+<title><![CDATA[ PRODTEST BOTH ]]></title>
+<description><![CDATA[ prodtest both new job ]]></description>
 <company><![CDATA[ ProRecruiters ]]></company>
 <city><![CDATA[ Tulsa ]]></city>
 <state><![CDATA[ Oklahoma ]]></state>
-<url><![CDATA[ https://google.com ]]></url>
+<url><![CDATA[ https://example.com/prodtest-both ]]></url>
 <cpc><![CDATA[ 0.2 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ pt9-warehouse ]]></referencenumber>
+<referencenumber><![CDATA[ pt9-both ]]></referencenumber>
 </job>
 </source>

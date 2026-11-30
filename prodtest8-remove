@@ -43,15 +43,4 @@
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ pt8-d ]]></referencenumber>
 </job>
-<job>
-<title><![CDATA[ PRODTEST REMOVE ]]></title>
-<description><![CDATA[ prodtest remove extra ]]></description>
-<company><![CDATA[ ProRecruiters ]]></company>
-<city><![CDATA[ Tulsa ]]></city>
-<state><![CDATA[ Oklahoma ]]></state>
-<url><![CDATA[ https://example.com/prodtest-remove ]]></url>
-<cpc><![CDATA[ 0.2 ]]></cpc>
-<country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ pt8-remove ]]></referencenumber>
-</job>
 </source>

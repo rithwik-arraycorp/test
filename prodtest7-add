@@ -43,4 +43,15 @@
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ pt7-d ]]></referencenumber>
 </job>
+<job>
+<title><![CDATA[ PRODTEST ADD ]]></title>
+<description><![CDATA[ prodtest add new job ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://example.com/prodtest-add ]]></url>
+<cpc><![CDATA[ 0.2 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ pt7-add ]]></referencenumber>
+</job>
 </source>
