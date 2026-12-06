@@ -1,12 +1,12 @@
 <source>
     <job>
-        <title><![CDATA[ Up to $25/hour | Refurb Wireman | Day Shift ]]></title>
-        <description><![CDATA[ QA1128 ]]></description>
-        <company><![CDATA[ ProRecruiters ]]></company>
-        <city><![CDATA[ Tulsa ]]></city>
-        <state><![CDATA[ Oklahoma ]]></state>
-        <url><![CDATA[ https://google.com ]]></url>
-        <cpc><![CDATA[ 0.3 ]]></cpc>
+        <title><![CDATA[ Regression 0612-1320 Title ]]></title>
+        <description><![CDATA[ Regression 0612-1320 description ]]></description>
+        <company><![CDATA[ Regression 0612-1320 Co ]]></company>
+        <city><![CDATA[ Austin ]]></city>
+        <state><![CDATA[ Texas ]]></state>
+        <url><![CDATA[ https://example.com/reg-0612-1320 ]]></url>
+        <cpc><![CDATA[ 0.35 ]]></cpc>
         <country><![CDATA[ United States ]]></country>
         <referencenumber><![CDATA[ 8f3a1c72-b641-4d90-a231-6c8e9b52f104 ]]></referencenumber>
     </job>
@@ -19,7 +19,7 @@
         <url><![CDATA[ https://google.com ]]></url>
         <cpc><![CDATA[ 0.2 ]]></cpc>
         <country><![CDATA[ United States ]]></country>
-        <referencenumber><![CDATA[ 9a4b2d83-c752-4ea1-b342-7d9fac63e215 ]]></referencenumber>
+        <referencenumber><![CDATA[ reg-0612-1320-ref ]]></referencenumber>
     </job>
     <job>
         <title><![CDATA[ Up to $22/hour | Enclosure Assembler | Weekly Pay! ]]></title>
@@ -143,25 +143,25 @@
         <referencenumber><![CDATA[ 45f6c83e-123d-495c-acf3-2484571ed2c6 ]]></referencenumber>
     </job>
     <job>
-        <title><![CDATA[ Up to $27/hour | Industrial Electrical Technician ]]></title>
-        <description><![CDATA[ QA1141 ]]></description>
+        <title><![CDATA[ Regression 0612-1320 Added ]]></title>
+        <description><![CDATA[ QA1140 ]]></description>
         <company><![CDATA[ ProRecruiters ]]></company>
         <city><![CDATA[ Oklahoma City ]]></city>
         <state><![CDATA[ Oklahoma ]]></state>
         <url><![CDATA[ https://google.com ]]></url>
-        <cpc><![CDATA[ 0.4 ]]></cpc>
+        <cpc><![CDATA[ 0.3 ]]></cpc>
         <country><![CDATA[ United States ]]></country>
-        <referencenumber><![CDATA[ 5607d94f-234e-4a6d-bdf4-3595682fe3d7 ]]></referencenumber>
+        <referencenumber><![CDATA[ reg-0612-1320-add ]]></referencenumber>
     </job>
     <job>
-        <title><![CDATA[ Up to $30/hour | Maintenance Technician | Full Time ]]></title>
-        <description><![CDATA[ QA1142 ]]></description>
+        <title><![CDATA[ Regression 0612-1320 Swapped ]]></title>
+        <description><![CDATA[ QA1140 ]]></description>
         <company><![CDATA[ ProRecruiters ]]></company>
-        <city><![CDATA[ Broken Arrow ]]></city>
+        <city><![CDATA[ Oklahoma City ]]></city>
         <state><![CDATA[ Oklahoma ]]></state>
         <url><![CDATA[ https://google.com ]]></url>
         <cpc><![CDATA[ 0.3 ]]></cpc>
         <country><![CDATA[ United States ]]></country>
-        <referencenumber><![CDATA[ 6718ea50-345f-4b7e-8ea5-46a67930f4e8 ]]></referencenumber>
+        <referencenumber><![CDATA[ reg-0612-1320-add-remove ]]></referencenumber>
     </job>
 </source>
