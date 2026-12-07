@@ -1,10 +1,10 @@
 <source>
 <job>
-<title><![CDATA[ Regression 0712-1521 Title ]]></title>
-<description><![CDATA[ Regression 0712-1521 description ]]></description>
-<company><![CDATA[ Regression 0712-1521 Co ]]></company>
-<city><![CDATA[ Austin ]]></city>
-<state><![CDATA[ Texas ]]></state>
+<title><![CDATA[ Regression 0712-1553 Title ]]></title>
+<description><![CDATA[ Regression 0712-1553 description ]]></description>
+<company><![CDATA[ Regression 0712-1553 Co ]]></company>
+<city><![CDATA[ Denver ]]></city>
+<state><![CDATA[ Colorado ]]></state>
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ e66ec6e2-1717-a004-d1c8-3a227407eb01 ]]></referencenumber>
 </job>
@@ -15,7 +15,7 @@
 <city><![CDATA[ Tulsa ]]></city>
 <state><![CDATA[ Oklahoma ]]></state>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ reg-0712-1521-ref ]]></referencenumber>
+<referencenumber><![CDATA[ reg-0712-1553-ref ]]></referencenumber>
 </job>
 <job>
 <title><![CDATA[ Regression 0712-1521 Added ]]></title>
@@ -27,24 +27,6 @@
 <referencenumber><![CDATA[ reg-0712-1521-add ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ Regression 0712-1521 Swapped ]]></title>
-<description><![CDATA[ both test ]]></description>
-<company><![CDATA[ ProRecruiters ]]></company>
-<city><![CDATA[ Tulsa ]]></city>
-<state><![CDATA[ Oklahoma ]]></state>
-<country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ reg-0712-1521-add-remove ]]></referencenumber>
-</job>
-<job>
-<title><![CDATA[ Regression 0712-1521 Filter Kept ]]></title>
-<description><![CDATA[ both test ]]></description>
-<company><![CDATA[ ProRecruiters ]]></company>
-<city><![CDATA[ Tulsa ]]></city>
-<state><![CDATA[ Oklahoma ]]></state>
-<country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ reg-0712-1521-filter-kept ]]></referencenumber>
-</job>
-<job>
 <title><![CDATA[ Regression 0712-1521 Filter Kept RegressionExcluded ]]></title>
 <description><![CDATA[ both test ]]></description>
 <company><![CDATA[ ProRecruiters ]]></company>
@@ -52,5 +34,41 @@
 <state><![CDATA[ Oklahoma ]]></state>
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ reg-0712-1521-filter-out ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 0712-1553 Added ]]></title>
+<description><![CDATA[ both test ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-0712-1553-add ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 0712-1553 Swapped ]]></title>
+<description><![CDATA[ both test ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-0712-1553-add-remove ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 0712-1553 Filter Kept ]]></title>
+<description><![CDATA[ both test ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-0712-1553-filter-kept ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 0712-1553 Filter Kept RegressionExcluded ]]></title>
+<description><![CDATA[ both test ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-0712-1553-filter-out ]]></referencenumber>
 </job>
 </source>
