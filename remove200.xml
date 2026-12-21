@@ -1,10 +1,10 @@
 <source>
 <job>
-<title><![CDATA[ $180/hours | Broken Arrow, OKla ]]></title>
-<description><![CDATA[ remove test ]]></description>
-<company><![CDATA[ ProRecruiters ]]></company>
-<city><![CDATA[ Tulsa ]]></city>
-<state><![CDATA[ Oklahoma ]]></state>
+<title><![CDATA[ Regression 2112-1429 Title ]]></title>
+<description><![CDATA[ Regression 2112-1429 description ]]></description>
+<company><![CDATA[ Regression 2112-1429 Co ]]></company>
+<city><![CDATA[ Austin ]]></city>
+<state><![CDATA[ Texas ]]></state>
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ e66ec6e2-1717-a004-d1c8-3a227407eb01 ]]></referencenumber>
 </job>
@@ -15,24 +15,42 @@
 <city><![CDATA[ Tulsa ]]></city>
 <state><![CDATA[ Oklahoma ]]></state>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ 7adb1c62-c737-1607-cfa1-3a2207cde948 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2112-1429-ref ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ $70k/year | Litigation Legal Assistant | Hiring ASAP! ]]></title>
+<title><![CDATA[ Regression 2112-1429 Added ]]></title>
 <description><![CDATA[ remove test ]]></description>
 <company><![CDATA[ ProRecruiters ]]></company>
 <city><![CDATA[ Tulsa ]]></city>
 <state><![CDATA[ Oklahoma ]]></state>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ d67c0098-dffc-d9d5-0fe3-3a227dc6c38f ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2112-1429-add ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ $20/hour | Warehouse Associate | Weekly Pay! ]]></title>
+<title><![CDATA[ Regression 2112-1429 Swapped ]]></title>
 <description><![CDATA[ remove test ]]></description>
 <company><![CDATA[ ProRecruiters ]]></company>
 <city><![CDATA[ Tulsa ]]></city>
 <state><![CDATA[ Oklahoma ]]></state>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ 55a77c8a-e1b5-bbdb-ff35-3a22bcc394d5 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2112-1429-add-remove ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 2112-1429 Filter Kept ]]></title>
+<description><![CDATA[ remove test ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-2112-1429-filter-kept ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 2112-1429 Filter Kept RegressionExcluded ]]></title>
+<description><![CDATA[ remove test ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-2112-1429-filter-out ]]></referencenumber>
 </job>
 </source>
