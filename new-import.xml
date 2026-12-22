@@ -1,0 +1,68 @@
+<source>
+<job>
+<title><![CDATA[ New Import 2212-170111-cdn3 CNC Machinist Day Shift ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 1 (2212-170111-cdn3): CNC Machinist Day Shift in Tulsa, Oklahoma. ]]></description>
+<company><![CDATA[ ProRecruiters ]]></company>
+<city><![CDATA[ Tulsa ]]></city>
+<state><![CDATA[ Oklahoma ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-1 ]]></url>
+<cpc><![CDATA[ 0.30 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ ni-2212-170111-cdn3-1 ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ New Import 2212-170111-cdn3 Industrial Electrical Technician ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 2 (2212-170111-cdn3): Industrial Electrical Technician in Austin, Texas. ]]></description>
+<company><![CDATA[ Summit Staffing ]]></company>
+<city><![CDATA[ Austin ]]></city>
+<state><![CDATA[ Texas ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-2 ]]></url>
+<cpc><![CDATA[ 0.25 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ ni-2212-170111-cdn3-2 ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ New Import 2212-170111-cdn3 Warehouse Associate RegressionExcluded ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 3 (2212-170111-cdn3): Warehouse Associate RegressionExcluded in Denver, Colorado. ]]></description>
+<company><![CDATA[ Northwind Logistics ]]></company>
+<city><![CDATA[ Denver ]]></city>
+<state><![CDATA[ Colorado ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-3 ]]></url>
+<cpc><![CDATA[ 0.20 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ ni-2212-170111-cdn3-3 ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ New Import 2212-170111-cdn3 Maintenance Technician Full Time ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-170111-cdn3): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ ni-2212-170111-cdn3-4 ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ New Import 2212-170111-cdn3 Quality Inspector Weekly Pay ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 5 (2212-170111-cdn3): Quality Inspector Weekly Pay in Dallas, Texas. ]]></description>
+<company><![CDATA[ Keystone Services ]]></company>
+<city><![CDATA[ Dallas ]]></city>
+<state><![CDATA[ Texas ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-5 ]]></url>
+<cpc><![CDATA[ 0.40 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ ni-2212-170111-cdn3-5 ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ New Import 2212-170111-cdn3 Forklift Operator Home Daily ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 6 (2212-170111-cdn3): Forklift Operator Home Daily in Atlanta, Georgia. ]]></description>
+<company><![CDATA[ Prairie Foods ]]></company>
+<city><![CDATA[ Atlanta ]]></city>
+<state><![CDATA[ Georgia ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-6 ]]></url>
+<cpc><![CDATA[ 0.45 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ ni-2212-170111-cdn3-6 ]]></referencenumber>
+</job>
+</source>
