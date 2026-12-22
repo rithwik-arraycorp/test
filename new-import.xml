@@ -1,12 +1,12 @@
 <source>
 <job>
-<title><![CDATA[ New Import 2212-170111-cdn3 CNC Machinist Day Shift ]]></title>
-<description><![CDATA[ Fresh staging new-import test job 1 (2212-170111-cdn3): CNC Machinist Day Shift in Tulsa, Oklahoma. ]]></description>
-<company><![CDATA[ ProRecruiters ]]></company>
-<city><![CDATA[ Tulsa ]]></city>
-<state><![CDATA[ Oklahoma ]]></state>
-<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-1 ]]></url>
-<cpc><![CDATA[ 0.30 ]]></cpc>
+<title><![CDATA[ Regression 2212-1702 Title ]]></title>
+<description><![CDATA[ Regression 2212-1702 description ]]></description>
+<company><![CDATA[ Regression 2212-1702 Co ]]></company>
+<city><![CDATA[ Austin ]]></city>
+<state><![CDATA[ Texas ]]></state>
+<url><![CDATA[ https://example.com/reg-2212-1702 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ ni-2212-170111-cdn3-1 ]]></referencenumber>
 </job>
@@ -19,7 +19,7 @@
 <url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-2 ]]></url>
 <cpc><![CDATA[ 0.25 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ ni-2212-170111-cdn3-2 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2212-1702-ref ]]></referencenumber>
 </job>
 <job>
 <title><![CDATA[ New Import 2212-170111-cdn3 Warehouse Associate RegressionExcluded ]]></title>
@@ -44,25 +44,47 @@
 <referencenumber><![CDATA[ ni-2212-170111-cdn3-4 ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ New Import 2212-170111-cdn3 Quality Inspector Weekly Pay ]]></title>
-<description><![CDATA[ Fresh staging new-import test job 5 (2212-170111-cdn3): Quality Inspector Weekly Pay in Dallas, Texas. ]]></description>
-<company><![CDATA[ Keystone Services ]]></company>
-<city><![CDATA[ Dallas ]]></city>
-<state><![CDATA[ Texas ]]></state>
-<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-5 ]]></url>
-<cpc><![CDATA[ 0.40 ]]></cpc>
+<title><![CDATA[ Regression 2212-1702 Added ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-170111-cdn3): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ ni-2212-170111-cdn3-5 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2212-1702-add ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ New Import 2212-170111-cdn3 Forklift Operator Home Daily ]]></title>
-<description><![CDATA[ Fresh staging new-import test job 6 (2212-170111-cdn3): Forklift Operator Home Daily in Atlanta, Georgia. ]]></description>
-<company><![CDATA[ Prairie Foods ]]></company>
-<city><![CDATA[ Atlanta ]]></city>
-<state><![CDATA[ Georgia ]]></state>
-<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-6 ]]></url>
-<cpc><![CDATA[ 0.45 ]]></cpc>
+<title><![CDATA[ Regression 2212-1702 Swapped ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-170111-cdn3): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ ni-2212-170111-cdn3-6 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2212-1702-add-remove ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 2212-1702 Filter Kept ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-170111-cdn3): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-2212-1702-filter-kept ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 2212-1702 Filter Kept RegressionExcluded ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-170111-cdn3): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-170111-cdn3-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-2212-1702-filter-out ]]></referencenumber>
 </job>
 </source>
