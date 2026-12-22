@@ -1,12 +1,12 @@
 <source>
 <job>
-<title><![CDATA[ New Import 2212-183001-hjs1 CNC Machinist Day Shift ]]></title>
-<description><![CDATA[ Fresh staging new-import test job 1 (2212-183001-hjs1): CNC Machinist Day Shift in Tulsa, Oklahoma. ]]></description>
-<company><![CDATA[ ProRecruiters ]]></company>
+<title><![CDATA[ Regression 2212-1833 Title ]]></title>
+<description><![CDATA[ Regression 2212-1833 description ]]></description>
+<company><![CDATA[ Regression 2212-1833 Co ]]></company>
 <city><![CDATA[ Tulsa ]]></city>
 <state><![CDATA[ Oklahoma ]]></state>
-<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-1 ]]></url>
-<cpc><![CDATA[ 0.30 ]]></cpc>
+<url><![CDATA[ https://example.com/reg-2212-1833 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
 <referencenumber><![CDATA[ ni-2212-183001-hjs1-1 ]]></referencenumber>
 </job>
@@ -19,14 +19,14 @@
 <url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-2 ]]></url>
 <cpc><![CDATA[ 0.25 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ ni-2212-183001-hjs1-2 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2212-1833-ref ]]></referencenumber>
 </job>
 <job>
 <title><![CDATA[ New Import 2212-183001-hjs1 Logistics Coordinator Second Shift ]]></title>
 <description><![CDATA[ Fresh staging new-import test job 3 (2212-183001-hjs1): Logistics Coordinator Second Shift in Denver, Colorado. ]]></description>
 <company><![CDATA[ Harbor Freightways ]]></company>
-<city><![CDATA[ Denver ]]></city>
-<state><![CDATA[ Colorado ]]></state>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
 <url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-3 ]]></url>
 <cpc><![CDATA[ 0.28 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
@@ -55,25 +55,47 @@
 <referencenumber><![CDATA[ ni-2212-183001-hjs1-5 ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ New Import 2212-183001-hjs1 Quality Inspector Weekly Pay ]]></title>
-<description><![CDATA[ Fresh staging new-import test job 6 (2212-183001-hjs1): Quality Inspector Weekly Pay in Dallas, Texas. ]]></description>
-<company><![CDATA[ Keystone Services ]]></company>
-<city><![CDATA[ Dallas ]]></city>
-<state><![CDATA[ Texas ]]></state>
-<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-6 ]]></url>
-<cpc><![CDATA[ 0.40 ]]></cpc>
+<title><![CDATA[ Regression 2212-1833 Added ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-183001-hjs1): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ ni-2212-183001-hjs1-6 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2212-1833-add ]]></referencenumber>
 </job>
 <job>
-<title><![CDATA[ New Import 2212-183001-hjs1 Forklift Operator Home Daily ]]></title>
-<description><![CDATA[ Fresh staging new-import test job 7 (2212-183001-hjs1): Forklift Operator Home Daily in Atlanta, Georgia. ]]></description>
-<company><![CDATA[ Prairie Foods ]]></company>
-<city><![CDATA[ Atlanta ]]></city>
-<state><![CDATA[ Georgia ]]></state>
-<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-7 ]]></url>
-<cpc><![CDATA[ 0.45 ]]></cpc>
+<title><![CDATA[ Regression 2212-1833 Swapped ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-183001-hjs1): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
 <country><![CDATA[ United States ]]></country>
-<referencenumber><![CDATA[ ni-2212-183001-hjs1-7 ]]></referencenumber>
+<referencenumber><![CDATA[ reg-2212-1833-add-remove ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 2212-1833 Filter Kept ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-183001-hjs1): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-2212-1833-filter-kept ]]></referencenumber>
+</job>
+<job>
+<title><![CDATA[ Regression 2212-1833 Filter Kept RegressionExcluded ]]></title>
+<description><![CDATA[ Fresh staging new-import test job 4 (2212-183001-hjs1): Maintenance Technician Full Time in Phoenix, Arizona. ]]></description>
+<company><![CDATA[ Ironline Manufacturing ]]></company>
+<city><![CDATA[ Phoenix ]]></city>
+<state><![CDATA[ Arizona ]]></state>
+<url><![CDATA[ https://example.com/jobs/ni-2212-183001-hjs1-4 ]]></url>
+<cpc><![CDATA[ 0.35 ]]></cpc>
+<country><![CDATA[ United States ]]></country>
+<referencenumber><![CDATA[ reg-2212-1833-filter-out ]]></referencenumber>
 </job>
 </source>
